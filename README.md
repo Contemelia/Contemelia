@@ -20,20 +20,18 @@ these days I mostly mess with models in ways they weren't meant to be messed wit
 
 ### stuff I'm proud of
 
-| | |
-|---|---|
-| 🥉 **[SmartKantine](https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner)** | meal demand forecasting for BMW's canteens, with uncertainty and a front end the kitchen staff actually use. third prize at the BMW Innovation Challenge 2026 |
-| 🖼️ **[MATTE](https://github.com/Contemelia/MATTE)** | frames my photos into consistent Instagram posts. runs in the browser, installable, nothing gets uploaded |
-| ⚛️ **[Quantum Circuit Retriever](https://github.com/Contemelia/Quantum-Circuit-Retriever)** | pulls quantum circuit diagrams out of arXiv papers for an NLP dataset. chewed through ~27k papers |
-| 🔐 **[NORVA](https://github.com/Contemelia/NORVA)** | encrypt, fragment and key-exchange your way out of cloud data breaches |
-| 🌱 **[Envyte](https://github.com/Contemelia/Envyte)** | tiny `.env` loader and runner, on PyPI as `envyte` |
+- **[Guardian](https://github.com/Contemelia/OTH-ECHO)**: built with team OTH-ECHO at the START hackathon in Innsbruck. took 2nd place overall and the best use of ElevenLabs prize
+- **[SmartKantine](https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner)**: meal demand forecasting for BMW's canteens, with uncertainty and a front end the kitchen staff actually use. third prize at the BMW Innovation Challenge 2026
+- **[MATTE](https://github.com/Contemelia/MATTE)**: frames my photos into consistent Instagram posts. runs in the browser, installable, nothing gets uploaded
+- **[Quantum Circuit Retriever](https://github.com/Contemelia/Quantum-Circuit-Retriever)**: pulls quantum circuit diagrams out of arXiv papers for an NLP dataset. chewed through ~27k papers
+- **[NORVA](https://github.com/Contemelia/NORVA)**: encrypt, fragment and key-exchange your way out of cloud data breaches
+- **[Envyte](https://github.com/Contemelia/Envyte)**: tiny `.env` loader and runner, on PyPI as `envyte`
 
 ### currently
 
-- 🧪 building StegoShield: attack, detect and sanitise steganography in neural network weights
-- 👁️ CV research on adversarial perturbations as a cross-modal language
-- 🦀 learning Rust to make a clock app with raw tick access, because why not
-- 🛡️ Guardian with [team OTH-ECHO](https://github.com/Contemelia/OTH-ECHO)
+- building StegoShield: attack, detect and sanitise steganography in neural network weights
+- CV research on adversarial perturbations as a cross-modal language
+- learning Rust to make a clock app with raw tick access, because why not
 
 ### what I work with
 
@@ -63,13 +61,13 @@ these days I mostly mess with models in ways they weren't meant to be messed wit
 
 <sub>this part updates itself every few hours</sub>
 
-#### 📡 lately on my public repos
+#### lately on my public repos
 
 <!-- LIVE:ACTIVITY:START -->
 - first refresh hasn't run yet
 <!-- LIVE:ACTIVITY:END -->
 
-#### 🗂️ recently pushed
+#### recently pushed
 
 <!-- LIVE:REPOSITORIES:START -->
 | repo | what it is | last push |
@@ -77,7 +75,7 @@ these days I mostly mess with models in ways they weren't meant to be messed wit
 | ... | first refresh hasn't run yet | ... |
 <!-- LIVE:REPOSITORIES:END -->
 
-#### 🧮 what my public code is actually made of
+#### what my public code is actually made of
 
 <!-- LIVE:LANGUAGES:START -->
 ```text
