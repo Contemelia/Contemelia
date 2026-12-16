@@ -15,6 +15,6 @@
   <text x="430" y="29" text-anchor="middle" fill="#6b6385" font-size="13">~/status</text>
   <g xml:space="preserve">
     <text class="line" style="animation-delay: 0.1s" x="28" y="76"><tspan fill="#2ee6c9">$ </tspan><tspan fill="#d8d2ea">uptime</tspan></text>
-    <text class="line" style="animation-delay: 0.25s" x="28" y="100"><tspan fill="#6b6385">waiting for the first refresh</tspan><tspan fill="#6b6385">   |   </tspan><tspan fill="#ff5fa2" font-weight="700">null void</tspan></text>
+    <text class="line" style="animation-delay: 0.25s" x="28" y="100"><tspan fill="#6b6385">last refresh </tspan><tspan fill="#2ee6c9">16 Dec 2026, 01:37</tspan><tspan fill="#6b6385"> berlin</tspan><tspan fill="#6b6385">   |   </tspan><tspan fill="#6b6385">auto-updates every 6h</tspan><tspan fill="#6b6385">   |   </tspan><tspan fill="#ff5fa2" font-weight="700">null void</tspan></text>
   </g>
 </svg>

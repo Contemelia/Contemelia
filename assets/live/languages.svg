@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="126" viewBox="0 0 860 126" font-family="'Space Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="226" viewBox="0 0 860 226" font-family="'Space Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15">
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b388ff"/><stop offset="0.5" stop-color="#2ee6c9"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
     <style>
@@ -10,11 +10,11 @@
       @keyframes pulse { 50% { opacity: 0.25; } }
     </style>
   </defs>
-  <rect x="1.5" y="1.5" width="857" height="123" rx="14" fill="#0d0b14" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="857" height="223" rx="14" fill="#0d0b14" stroke="url(#edge)" stroke-width="3"/>
   <circle cx="30" cy="24" r="6" fill="#ff5fa2"/><circle cx="50" cy="24" r="6" fill="#b388ff"/><circle cx="70" cy="24" r="6" fill="#2ee6c9"/>
   <text x="430" y="29" text-anchor="middle" fill="#6b6385" font-size="13">~/live/languages</text>
   <g xml:space="preserve">
     <text class="line" style="animation-delay: 0.1s" x="28" y="76"><tspan fill="#2ee6c9">$ </tspan><tspan fill="#d8d2ea">du --by-language ~/repos</tspan></text>
-    <text class="line" style="animation-delay: 0.25s" x="28" y="100"><tspan fill="#6b6385">booting... first refresh hasn't run yet</tspan></text>
   </g>
+  <g transform="translate(0 88)"><text class="line" style="animation-delay: 0.40s" x="28" y="15" fill="#d8d2ea">html</text><rect x="190" y="4" width="570" height="12" rx="6" fill="#1e1a2c"/><rect class="grow" style="animation-delay: 0.40s" x="190" y="4" width="264.3" height="12" rx="6" fill="#ff5fa2"/><text class="line" style="animation-delay: 0.40s" x="832" y="15" text-anchor="end" fill="#6b6385">46.4 %</text><text class="line" style="animation-delay: 0.55s" x="28" y="39" fill="#d8d2ea">python</text><rect x="190" y="28" width="570" height="12" rx="6" fill="#1e1a2c"/><rect class="grow" style="animation-delay: 0.55s" x="190" y="28" width="147.5" height="12" rx="6" fill="#b388ff"/><text class="line" style="animation-delay: 0.55s" x="832" y="39" text-anchor="end" fill="#6b6385">25.9 %</text><text class="line" style="animation-delay: 0.70s" x="28" y="63" fill="#d8d2ea">jupyter notebook</text><rect x="190" y="52" width="570" height="12" rx="6" fill="#1e1a2c"/><rect class="grow" style="animation-delay: 0.70s" x="190" y="52" width="85.9" height="12" rx="6" fill="#2ee6c9"/><text class="line" style="animation-delay: 0.70s" x="832" y="63" text-anchor="end" fill="#6b6385">15.1 %</text><text class="line" style="animation-delay: 0.85s" x="28" y="87" fill="#d8d2ea">javascript</text><rect x="190" y="76" width="570" height="12" rx="6" fill="#1e1a2c"/><rect class="grow" style="animation-delay: 0.85s" x="190" y="76" width="61.5" height="12" rx="6" fill="#ff5fa2"/><text class="line" style="animation-delay: 0.85s" x="832" y="87" text-anchor="end" fill="#6b6385">10.8 %</text><text class="line" style="animation-delay: 1.00s" x="28" y="111" fill="#d8d2ea">css</text><rect x="190" y="100" width="570" height="12" rx="6" fill="#1e1a2c"/><rect class="grow" style="animation-delay: 1.00s" x="190" y="100" width="10.8" height="12" rx="6" fill="#b388ff"/><text class="line" style="animation-delay: 1.00s" x="832" y="111" text-anchor="end" fill="#6b6385">1.9 %</text></g>
 </svg>
