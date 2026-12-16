@@ -3,98 +3,53 @@
 </p>
 
 <p align="center">
-  <a href="https://contemelia.github.io/"><img src="https://img.shields.io/badge/site-contemelia.github.io-b388ff?style=flat-square&labelColor=0d0b14" alt="Website" /></a>
-  <a href="https://instagram.com/contemel.ia"><img src="https://img.shields.io/badge/ig-@contemel.ia-ff5fa2?style=flat-square&logo=instagram&logoColor=white&labelColor=0d0b14" alt="Instagram @contemel.ia" /></a>
-  <a href="https://instagram.com/miscomplete.archive"><img src="https://img.shields.io/badge/ig-@miscomplete.archive-ff5fa2?style=flat-square&logo=instagram&logoColor=white&labelColor=0d0b14" alt="Instagram @miscomplete.archive" /></a>
-  <a href="https://twitch.tv/retsuseihyoujin"><img src="https://img.shields.io/badge/twitch-retsuseihyoujin-2ee6c9?style=flat-square&logo=twitch&logoColor=white&labelColor=0d0b14" alt="Twitch" /></a>
-  <a href="https://reddit.com/user/Contemelia"><img src="https://img.shields.io/badge/reddit-u/Contemelia-2ee6c9?style=flat-square&logo=reddit&logoColor=white&labelColor=0d0b14" alt="Reddit" /></a>
+  <a href="https://contemelia.github.io/"><img src="./assets/links/site-contemelia-github-io.svg" alt="site contemelia.github.io" height="32" /></a>&nbsp;<a href="https://instagram.com/contemel.ia"><img src="./assets/links/ig-contemel-ia.svg" alt="ig @contemel.ia" height="32" /></a>&nbsp;<a href="https://instagram.com/miscomplete.archive"><img src="./assets/links/ig-miscomplete-archive.svg" alt="ig @miscomplete.archive" height="32" /></a>&nbsp;<a href="https://twitch.tv/retsuseihyoujin"><img src="./assets/links/twitch-retsuseihyoujin.svg" alt="twitch retsuseihyoujin" height="32" /></a>&nbsp;<a href="https://reddit.com/user/Contemelia"><img src="./assets/links/reddit-u-contemelia.svg" alt="reddit u/Contemelia" height="32" /></a>
 </p>
 
----
-
-hey, I'm Contemelia.
-
-doing my MSc in AI for Industrial Application at OTH Amberg-Weiden and teaching programming there on the side. before that: B.Tech in CS (data science) at VIT, a couple of cybersecurity internships, and a CEH cert I still like to use as an excuse to poke at things.
-
-these days I mostly mess with models in ways they weren't meant to be messed with. hiding payloads in network weights, adversarial noise that maybe means something across modalities, that kind of stuff. when I'm not doing that I'm shooting on a Sony A6400 and writing little tools so I don't have to edit the same frame forty times.
-
-### stuff I'm proud of
-
-- **[Guardian](https://github.com/Contemelia/OTH-ECHO)**: built with team OTH-ECHO at the START hackathon in Innsbruck. took 2nd place overall and the best use of ElevenLabs prize
-- **[SmartKantine](https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner)**: meal demand forecasting for BMW's canteens, with uncertainty and a front end the kitchen staff actually use. third prize at the BMW Innovation Challenge 2026
-- **[MATTE](https://github.com/Contemelia/MATTE)**: frames my photos into consistent Instagram posts. runs in the browser, installable, nothing gets uploaded
-- **[Quantum Circuit Retriever](https://github.com/Contemelia/Quantum-Circuit-Retriever)**: pulls quantum circuit diagrams out of arXiv papers for an NLP dataset. chewed through ~27k papers
-- **[NORVA](https://github.com/Contemelia/NORVA)**: encrypt, fragment and key-exchange your way out of cloud data breaches
-- **[Envyte](https://github.com/Contemelia/Envyte)**: tiny `.env` loader and runner, on PyPI as `envyte`
-
-### currently
-
-- building StegoShield: attack, detect and sanitise steganography in neural network weights
-- CV research on adversarial perturbations as a cross-modal language
-- learning Rust to make a clock app with raw tick access, because why not
-
-### what I work with
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Rust_(learning)-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust (learning)" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MySQL-00000f?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Illustrator" />
+<p align="center">
+  <img src="./assets/about.svg" alt="about Contemelia" width="100%" />
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/Contemelia/OTH-ECHO"><img src="./assets/projects/guardian.svg" alt="Guardian: built with team OTH-ECHO at the START hackathon in Innsbruck." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner"><img src="./assets/projects/smartkantine.svg" alt="SmartKantine: meal demand forecasting for BMW's canteens, with uncertainty and a front end the kitchen staff actually use." width="49%" /></a>
+</p>
 
-## live feed
+<p align="center">
+  <a href="https://github.com/Contemelia/MATTE"><img src="./assets/projects/matte.svg" alt="MATTE: frames my photos into consistent Instagram posts. runs in the browser, nothing gets uploaded." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Quantum-Circuit-Retriever"><img src="./assets/projects/qcr.svg" alt="Quantum Circuit Retriever: pulls quantum circuit diagrams out of arXiv papers for an NLP dataset. chewed through ~27k papers." width="49%" /></a>
+</p>
 
-<sub>this part updates itself every few hours</sub>
+<p align="center">
+  <a href="https://github.com/Contemelia/NORVA"><img src="./assets/projects/norva.svg" alt="NORVA: encrypt, fragment and key-exchange your way out of cloud data breaches." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Envyte"><img src="./assets/projects/envyte.svg" alt="Envyte: tiny .env loader and runner. pip install envyte." width="49%" /></a>
+</p>
 
-#### lately on my public repos
+<p align="center">
+  <img src="./assets/currently.svg" alt="what I'm working on right now" width="100%" />
+</p>
 
-<!-- LIVE:ACTIVITY:START -->
-- first refresh hasn't run yet
-<!-- LIVE:ACTIVITY:END -->
+<p align="center">
+  <img src="./assets/stack.svg" alt="languages, tools and certs I work with" width="100%" />
+</p>
 
-#### recently pushed
+<p align="center">
+  <img src="./assets/live/activity.svg" alt="recent public activity, refreshed automatically" width="100%" />
+</p>
 
-<!-- LIVE:REPOSITORIES:START -->
-| repo | what it is | last push |
-|---|---|---|
-| ... | first refresh hasn't run yet | ... |
-<!-- LIVE:REPOSITORIES:END -->
+<p align="center">
+  <img src="./assets/live/repositories.svg" alt="most recently pushed repositories, refreshed automatically" width="100%" />
+</p>
 
-#### what my public code is actually made of
-
-<!-- LIVE:LANGUAGES:START -->
-```text
-first refresh hasn't run yet
-```
-<!-- LIVE:LANGUAGES:END -->
+<p align="center">
+  <img src="./assets/live/languages.svg" alt="language share across my public repositories, refreshed automatically" width="100%" />
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Contemelia/Contemelia/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Contemelia/Contemelia/output/snake-light.svg" />
-    <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/Contemelia/Contemelia/output/snake-dark.svg" />
+    <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/Contemelia/Contemelia/output/snake-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-<!-- LIVE:UPDATED:START -->
-<sub>waiting for the first refresh</sub>
-<!-- LIVE:UPDATED:END -->
+  <img src="./assets/live/status.svg" alt="time of the last automatic refresh" width="100%" />
 </p>
-
-<p align="center"><i>"Null Void"</i></p>
