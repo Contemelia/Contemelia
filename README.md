@@ -1,45 +1,55 @@
+<!-- hey, you're reading the source. the cards live on the live-cards branch and rebuild every 6h. null void. -->
+
 <p align="center">
   <img src="./assets/header.svg" alt="Contemelia: MSc AI student at OTH Amberg-Weiden, into ML and security" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://contemelia.github.io/"><img src="./assets/links/site-contemelia-github-io.svg" alt="site contemelia.github.io" height="32" /></a>&nbsp;<a href="https://instagram.com/contemel.ia"><img src="./assets/links/ig-contemel-ia.svg" alt="ig @contemel.ia" height="32" /></a>&nbsp;<a href="https://instagram.com/miscomplete.archive"><img src="./assets/links/ig-miscomplete-archive.svg" alt="ig @miscomplete.archive" height="32" /></a>&nbsp;<a href="https://twitch.tv/contemelia"><img src="./assets/links/twitch-contemelia.svg" alt="twitch contemelia" height="32" /></a>&nbsp;<a href="https://reddit.com/user/Contemelia"><img src="./assets/links/reddit-u-contemelia.svg" alt="reddit u/Contemelia" height="32" /></a>
+  <a href="https://contemelia.github.io/"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/links/site-contemelia-github-io.svg" alt="site contemelia.github.io" height="32" /></a>&nbsp;<a href="https://instagram.com/contemel.ia"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/links/ig-contemel-ia.svg" alt="ig @contemel.ia" height="32" /></a>&nbsp;<a href="https://instagram.com/miscomplete.archive"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/links/ig-miscomplete-archive.svg" alt="ig @miscomplete.archive" height="32" /></a>&nbsp;<a href="https://twitch.tv/contemelia"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/links/twitch-contemelia.svg" alt="twitch contemelia" height="32" /></a>&nbsp;<a href="https://reddit.com/user/Contemelia"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/links/reddit-u-contemelia.svg" alt="reddit u/Contemelia" height="32" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" alt="about Contemelia" width="100%" />
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/neofetch.svg" alt="neofetch: role, uptime, repos, followers, top languages" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Contemelia/OTH-ECHO"><img src="./assets/projects/guardian.svg" alt="Guardian: built with team OTH-ECHO at the START hackathon in Innsbruck." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner"><img src="./assets/projects/smartkantine.svg" alt="SmartKantine: meal demand forecasting for BMW's canteens, with uncertainty and a front end the kitchen staff actually use." width="49%" /></a>
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/about.svg" alt="about Contemelia" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Contemelia/MATTE"><img src="./assets/projects/matte.svg" alt="MATTE: frames my photos into consistent Instagram posts. runs in the browser, nothing gets uploaded." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Quantum-Circuit-Retriever"><img src="./assets/projects/qcr.svg" alt="Quantum Circuit Retriever: pulls quantum circuit diagrams out of arXiv papers for an NLP dataset. chewed through ~27k papers." width="49%" /></a>
+  <a href="https://github.com/Contemelia/OTH-ECHO"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/guardian.svg" alt="Guardian" width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/smartkantine.svg" alt="SmartKantine" width="49%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Contemelia/NORVA"><img src="./assets/projects/norva.svg" alt="NORVA: encrypt, fragment and key-exchange your way out of cloud data breaches." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Envyte"><img src="./assets/projects/envyte.svg" alt="Envyte: tiny .env loader and runner. pip install envyte." width="49%" /></a>
+  <a href="https://github.com/Contemelia/MATTE"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/matte.svg" alt="MATTE" width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Quantum-Circuit-Retriever"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/qcr.svg" alt="Quantum Circuit Retriever" width="49%" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/currently.svg" alt="what I'm working on right now" width="100%" />
+  <a href="https://github.com/Contemelia/NORVA"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/norva.svg" alt="NORVA" width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Envyte"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/envyte.svg" alt="Envyte" width="49%" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="languages, tools and certs I work with" width="100%" />
+  <a href="https://github.com/Contemelia/8192"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/8192.svg" alt="8192" width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/PrePTEL"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/preptel.svg" alt="PrePTEL" width="49%" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/live/activity.svg" alt="recent public activity, refreshed automatically" width="100%" />
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/currently.svg" alt="what I'm working on right now" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/live/repositories.svg" alt="most recently pushed repositories, refreshed automatically" width="100%" />
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/stack.svg" alt="languages, tools and certs I work with" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/live/languages.svg" alt="language share across my public repositories, refreshed automatically" width="100%" />
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/live/activity.svg" alt="recent public activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/live/repositories.svg" alt="most recently pushed repositories" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/live/languages.svg" alt="language share across my public repositories" width="100%" />
 </p>
 
 <p align="center">
@@ -51,5 +61,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/live/status.svg" alt="time of the last automatic refresh" width="100%" />
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/fortune.svg" alt="today's fortune" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/live/status.svg" alt="time of the last automatic refresh" width="100%" />
 </p>

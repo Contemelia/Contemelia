@@ -1,6 +1,7 @@
-# Rebuilds the SVG cards of the profile: static ones from profile/content.json,
-# live ones (activity, recent repositories, language share) from the public
-# GitHub API. Commits only when a card actually changed.
+# Builds every SVG card of the profile and publishes them to the live-cards
+# branch, which README.md reads from. Nothing is committed to main, so main only
+# ever changes through pull requests from initial-development and a refresh can
+# never collide with one.
 name: Refresh the live profile
 
 on:
@@ -26,18 +27,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Rebuild the cards
+      - name: Build the cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_profile.py
-      - name: Commit when a card changed
-        run: |
-          if test -z "$(git status --porcelain assets)"; then
-            echo "nothing changed"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
-          git commit -m "Refresh live profile | $(TZ=Europe/Berlin date +%Y%m%d%H%M)"
-          git push
+      - name: Publish them to live-cards
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: live-cards
+          build_dir: build
+          keep_history: false
+          jekyll: false
+          commit_message: "Refresh live cards"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

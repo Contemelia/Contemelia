@@ -19,6 +19,17 @@
       .cursor { animation: blink 1s steps(1, end) infinite; }
       @keyframes blink { 50% { opacity: 0; } }
       .drift { animation: drift 6s ease-in-out infinite alternate; }
+      .glitch { opacity: 0; animation: glitch 5s steps(1, end) infinite; }
+      .glitch-pink { animation-delay: 1.2s; }
+      .glitch-teal { animation-delay: 1.25s; }
+      @keyframes glitch {
+        0% { opacity: 0; transform: translate(0, 0); }
+        2% { opacity: 0.85; transform: translate(-3px, 1px); }
+        4% { opacity: 0.85; transform: translate(3px, -1px); }
+        6% { opacity: 0; transform: translate(0, 0); }
+        52% { opacity: 0.7; transform: translate(2px, 0); }
+        53% { opacity: 0; transform: translate(0, 0); }
+      }
       @keyframes drift { to { transform: translateX(14px); } }
     </style>
   </defs>
@@ -30,6 +41,8 @@
   <circle cx="70" cy="28" r="6" fill="#2ee6c9"/>
   <text x="430" y="33" text-anchor="middle" fill="#6b6385" font-size="13">contemelia@amberg: ~</text>
 
+  <text class="glitch glitch-pink" x="40" y="72" fill="#ff5fa2" font-size="30" font-weight="700" letter-spacing="2">CONTEMELIA</text>
+  <text class="glitch glitch-teal" x="40" y="72" fill="#2ee6c9" font-size="30" font-weight="700" letter-spacing="2">CONTEMELIA</text>
   <text x="40" y="72" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="2">CONTEMELIA<tspan class="drift" fill="#ff5fa2">_</tspan></text>
 
   <g font-size="17" xml:space="preserve">
