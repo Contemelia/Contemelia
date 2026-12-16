@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" font-family="'Space Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b388ff"/>
+      <stop offset="0.5" stop-color="#2ee6c9"/>
+      <stop offset="1" stop-color="#ff5fa2"/>
+    </linearGradient>
+    <clipPath id="line-1"><rect class="reveal reveal-1" x="40" y="88" height="30" width="0"/></clipPath>
+    <clipPath id="line-2"><rect class="reveal reveal-2" x="40" y="122" height="30" width="0"/></clipPath>
+    <clipPath id="line-3"><rect class="reveal reveal-3" x="40" y="156" height="30" width="0"/></clipPath>
+    <clipPath id="line-4"><rect class="reveal reveal-4" x="40" y="190" height="30" width="0"/></clipPath>
+    <style>
+      .reveal { animation: type 1.4s steps(40, end) forwards; }
+      .reveal-1 { animation-delay: 0.4s; }
+      .reveal-2 { animation-delay: 2.0s; }
+      .reveal-3 { animation-delay: 3.6s; }
+      .reveal-4 { animation-delay: 5.2s; }
+      @keyframes type { to { width: 780px; } }
+      .cursor { animation: blink 1s steps(1, end) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .drift { animation: drift 6s ease-in-out infinite alternate; }
+      @keyframes drift { to { transform: translateX(14px); } }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="857" height="247" rx="14" fill="#0d0b14" stroke="url(#edge)" stroke-width="3"/>
+
+  <circle cx="30" cy="28" r="6" fill="#ff5fa2"/>
+  <circle cx="50" cy="28" r="6" fill="#b388ff"/>
+  <circle cx="70" cy="28" r="6" fill="#2ee6c9"/>
+  <text x="430" y="33" text-anchor="middle" fill="#6b6385" font-size="13">contemelia@amberg: ~</text>
+
+  <text x="40" y="72" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="2">CONTEMELIA<tspan class="drift" fill="#ff5fa2">_</tspan></text>
+
+  <g font-size="17" xml:space="preserve">
+    <text clip-path="url(#line-1)" x="40" y="110"><tspan fill="#2ee6c9">$</tspan><tspan fill="#d8d2ea"> whoami</tspan><tspan fill="#b388ff">  # MSc AI student @ OTH Amberg-Weiden</tspan></text>
+    <text clip-path="url(#line-2)" x="40" y="144"><tspan fill="#2ee6c9">$</tspan><tspan fill="#d8d2ea"> cat interests</tspan><tspan fill="#b388ff">  # ML, security, breaking models on purpose</tspan></text>
+    <text clip-path="url(#line-3)" x="40" y="178"><tspan fill="#2ee6c9">$</tspan><tspan fill="#d8d2ea"> ls side-quests</tspan><tspan fill="#b388ff">  # photos, web tools, a clock in rust</tspan></text>
+    <text clip-path="url(#line-4)" x="40" y="212"><tspan fill="#2ee6c9">$</tspan><tspan fill="#d8d2ea"> echo $STATUS</tspan><tspan fill="#ff5fa2">  # null void</tspan></text>
+  </g>
+  <rect class="cursor" x="40" y="222" width="10" height="3" fill="#2ee6c9"/>
+</svg>
