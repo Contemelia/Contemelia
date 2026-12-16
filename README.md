@@ -66,7 +66,7 @@ these days I mostly mess with models in ways they weren't meant to be messed wit
 #### 📡 lately on my public repos
 
 <!-- LIVE:ACTIVITY:START -->
-- first refresh hasn't run yet
+- `12 Dec 2026` made public [Contemelia/OTH-ECHO](https://github.com/Contemelia/OTH-ECHO)
 <!-- LIVE:ACTIVITY:END -->
 
 #### 🗂️ recently pushed
@@ -74,14 +74,22 @@ these days I mostly mess with models in ways they weren't meant to be messed wit
 <!-- LIVE:REPOSITORIES:START -->
 | repo | what it is | last push |
 |---|---|---|
-| ... | first refresh hasn't run yet | ... |
+| [MATTE](https://github.com/Contemelia/MATTE) | no description yet, it's on the list | 16 Dec 2026 |
+| [OTH-ECHO](https://github.com/Contemelia/OTH-ECHO) | no description yet, it's on the list | 12 Dec 2026 |
+| [BMW-Innovation-Challenge-2026-AI-Meal-Planner](https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner) | no description yet, it's on the list | 10 Oct 2026 |
+| [Quantum-Circuit-Retriever](https://github.com/Contemelia/Quantum-Circuit-Retriever) | Extract quantum circuit diagrams from arXiv papers and build a dataset for downstream NLP work. | 12 Apr 2026 |
+| [Envyte](https://github.com/Contemelia/Envyte) | Tiny helper to auto-load environment variables from .env files and run your commands or Python scripts with those variables available. It also exposes a small Python API for reading env values safely. | 18 Aug 2025 |
 <!-- LIVE:REPOSITORIES:END -->
 
 #### 🧮 what my public code is actually made of
 
 <!-- LIVE:LANGUAGES:START -->
 ```text
-first refresh hasn't run yet
+HTML              ███████████░░░░░░░░░░░░░   46.4 %
+Python            ██████░░░░░░░░░░░░░░░░░░   25.9 %
+Jupyter Notebook  ████░░░░░░░░░░░░░░░░░░░░   15.1 %
+JavaScript        ███░░░░░░░░░░░░░░░░░░░░░   10.8 %
+CSS               ░░░░░░░░░░░░░░░░░░░░░░░░    1.9 %
 ```
 <!-- LIVE:LANGUAGES:END -->
 
@@ -95,7 +103,7 @@ first refresh hasn't run yet
 
 <p align="center">
 <!-- LIVE:UPDATED:START -->
-<sub>waiting for the first refresh</sub>
+<sub>last refreshed 16 Dec 2026, 01:30 (Berlin) by a bot, not by me</sub>
 <!-- LIVE:UPDATED:END -->
 </p>
 
