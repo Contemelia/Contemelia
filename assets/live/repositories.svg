@@ -15,9 +15,9 @@
   <text x="430" y="29" text-anchor="middle" fill="#6b6385" font-size="13">~/live/repos</text>
   <g xml:space="preserve">
     <text class="line" style="animation-delay: 0.1s" x="28" y="76"><tspan fill="#2ee6c9">$ </tspan><tspan fill="#d8d2ea">ls -t ~/repos | head -5</tspan></text>
-    <text class="line" style="animation-delay: 0.25s" x="28" y="100"><tspan fill="#6b6385">16 Dec 26  </tspan><tspan fill="#ff5fa2" font-weight="700">MATTE                     </tspan><tspan fill="#d8d2ea">no description yet</tspan></text>
-    <text class="line" style="animation-delay: 0.37s" x="28" y="124"><tspan fill="#6b6385">12 Dec 26  </tspan><tspan fill="#ff5fa2" font-weight="700">OTH-ECHO                  </tspan><tspan fill="#d8d2ea">no description yet</tspan></text>
-    <text class="line" style="animation-delay: 0.49s" x="28" y="148"><tspan fill="#6b6385">10 Oct 26  </tspan><tspan fill="#ff5fa2" font-weight="700">BMW-Innovation-Challe...  </tspan><tspan fill="#d8d2ea">no description yet</tspan></text>
+    <text class="line" style="animation-delay: 0.25s" x="28" y="100"><tspan fill="#6b6385">16 Dec 26  </tspan><tspan fill="#ff5fa2" font-weight="700">MATTE                     </tspan><tspan fill="#d8d2ea">Frames photos into consistent Instagram posts, ri...</tspan></text>
+    <text class="line" style="animation-delay: 0.37s" x="28" y="124"><tspan fill="#6b6385">12 Dec 26  </tspan><tspan fill="#ff5fa2" font-weight="700">OTH-ECHO                  </tspan><tspan fill="#d8d2ea">Guardian: when a scam call is confirmed, an AI ag...</tspan></text>
+    <text class="line" style="animation-delay: 0.49s" x="28" y="148"><tspan fill="#6b6385">10 Oct 26  </tspan><tspan fill="#ff5fa2" font-weight="700">BMW-Innovation-Challe...  </tspan><tspan fill="#d8d2ea">SmartKantine: forecasts canteen demand per dish,...</tspan></text>
     <text class="line" style="animation-delay: 0.61s" x="28" y="172"><tspan fill="#6b6385">12 Apr 26  </tspan><tspan fill="#ff5fa2" font-weight="700">Quantum-Circuit-Retri...  </tspan><tspan fill="#d8d2ea">Extract quantum circuit diagrams from arXiv paper...</tspan></text>
     <text class="line" style="animation-delay: 0.73s" x="28" y="196"><tspan fill="#6b6385">18 Aug 25  </tspan><tspan fill="#ff5fa2" font-weight="700">Envyte                    </tspan><tspan fill="#d8d2ea">Tiny helper to auto-load environment variables fr...</tspan></text>
   </g>
