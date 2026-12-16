@@ -41,6 +41,19 @@ COLOUR_BY_STYLE = {
     "purple": THEME["purple"]
 }
 
+# GitHub's own language colours, for the dot in front of a language name.
+LANGUAGE_COLOURS = {
+    "Python": "#3572A5",
+    "JavaScript": "#f1e05a",
+    "HTML": "#e34c26",
+    "CSS": "#663399",
+    "Jupyter Notebook": "#DA5B0B",
+    "C": "#555555",
+    "C++": "#f34b7d",
+    "Rust": "#dea584",
+    "Shell": "#89e051"
+}
+
 # One segment is a piece of text in one style; one line is a list of segments.
 Segment = Tuple[str, str]
 Line = List[Segment]
@@ -113,7 +126,8 @@ def render_segments(segments: Sequence[Segment]) -> str:
     Parameters
     ----------
     segments : sequence of Segment
-        The pieces of the line.
+        The pieces of the line. A style of the form "language:Python" takes
+        the colour GitHub uses for that language.
 
     Returns
     -------
@@ -122,8 +136,12 @@ def render_segments(segments: Sequence[Segment]) -> str:
     """
     parts = []
     for text, style in segments:
+        if style.startswith("language:"):
+            colour = LANGUAGE_COLOURS.get(style.split(":", 1)[1], THEME["dim"])
+        else:
+            colour = COLOUR_BY_STYLE[style]
         weight = ' font-weight="700"' if style == "accent" else ""
-        parts.append('<tspan fill="' + COLOUR_BY_STYLE[style] + '"' + weight + ">" + escape(text) + "</tspan>")
+        parts.append('<tspan fill="' + colour + '"' + weight + ">" + escape(text) + "</tspan>")
     return "".join(parts)
 
 
