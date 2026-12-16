@@ -1,6 +1,6 @@
-# Regenerates the live sections of README.md (activity, recent repositories,
-# language share) from the public GitHub API. Commits only when something
-# actually changed, so quiet days leave the history alone.
+# Rebuilds the SVG cards of the profile: static ones from profile/content.json,
+# live ones (activity, recent repositories, language share) from the public
+# GitHub API. Commits only when a card actually changed.
 name: Refresh the live profile
 
 on:
@@ -8,7 +8,7 @@ on:
     - cron: "17 */6 * * *"
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/refresh-profile.yml"]
+    paths: ["scripts/**", "profile/**", ".github/workflows/refresh-profile.yml"]
   workflow_dispatch:
 
 permissions:
@@ -26,18 +26,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Regenerate the live sections
+      - name: Rebuild the cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/refresh_profile.py
-      - name: Commit when the README changed
+        run: python scripts/build_profile.py
+      - name: Commit when a card changed
         run: |
-          if git diff --quiet README.md; then
+          if test -z "$(git status --porcelain assets)"; then
             echo "nothing changed"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add assets
           git commit -m "Refresh live profile | $(TZ=Europe/Berlin date +%Y%m%d%H%M)"
           git push

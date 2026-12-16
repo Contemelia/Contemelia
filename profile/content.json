@@ -1,0 +1,75 @@
+{
+    "about": [
+        "hey, I'm Contemelia.",
+        "",
+        "doing my MSc in AI for Industrial Application at OTH Amberg-Weiden and teaching programming there on the side. before that: B.Tech in CS (data science) at VIT, a couple of cybersecurity internships, and a CEH cert I still use as an excuse to poke at things.",
+        "",
+        "these days I mostly mess with models in ways they weren't meant to be messed with. when I'm not doing that I'm shooting on a Sony A6400 and writing little tools so I don't have to edit the same frame forty times."
+    ],
+    "projects": [
+        {
+            "name": "Guardian",
+            "command": "guardian",
+            "url": "https://github.com/Contemelia/OTH-ECHO",
+            "description": "built with team OTH-ECHO at the START hackathon in Innsbruck.",
+            "tags": ["2nd place", "best use of ElevenLabs"]
+        },
+        {
+            "name": "SmartKantine",
+            "command": "smartkantine",
+            "url": "https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner",
+            "description": "meal demand forecasting for BMW's canteens, with uncertainty and a front end the kitchen staff actually use.",
+            "tags": ["3rd place", "BMW Innovation Challenge"]
+        },
+        {
+            "name": "MATTE",
+            "command": "matte",
+            "url": "https://github.com/Contemelia/MATTE",
+            "description": "frames my photos into consistent Instagram posts. runs in the browser, nothing gets uploaded.",
+            "tags": ["javascript", "pwa"]
+        },
+        {
+            "name": "Quantum Circuit Retriever",
+            "command": "qcr",
+            "url": "https://github.com/Contemelia/Quantum-Circuit-Retriever",
+            "description": "pulls quantum circuit diagrams out of arXiv papers for an NLP dataset. chewed through ~27k papers.",
+            "tags": ["python", "dataset"]
+        },
+        {
+            "name": "NORVA",
+            "command": "norva",
+            "url": "https://github.com/Contemelia/NORVA",
+            "description": "encrypt, fragment and key-exchange your way out of cloud data breaches.",
+            "tags": ["security", "python"]
+        },
+        {
+            "name": "Envyte",
+            "command": "envyte",
+            "url": "https://github.com/Contemelia/Envyte",
+            "description": "tiny .env loader and runner. pip install envyte.",
+            "tags": ["python", "pypi"]
+        }
+    ],
+    "currently": [
+        {"process": "stegoshield", "state": "running", "note": "attack, detect and sanitise steganography in NN weights"},
+        {"process": "cv-research", "state": "running", "note": "adversarial perturbations as a cross-modal language"},
+        {"process": "rust-clock", "state": "learning", "note": "a clock app with raw tick access, because why not"},
+        {"process": "teaching", "state": "running", "note": "programming at OTH"}
+    ],
+    "stack": [
+        {"group": "languages", "items": ["python", "c", "c++", "javascript", "html", "css", "rust*"]},
+        {"group": "data / ml", "items": ["numpy", "pandas"]},
+        {"group": "infra", "items": ["docker", "node.js", "nginx", "github pages"]},
+        {"group": "databases", "items": ["mysql", "mongodb"]},
+        {"group": "security", "items": ["CEHv12"]},
+        {"group": "design", "items": ["photoshop", "illustrator", "inkscape"]}
+    ],
+    "stack_footnote": "* still learning",
+    "links": [
+        {"label": "site", "value": "contemelia.github.io", "url": "https://contemelia.github.io/"},
+        {"label": "ig", "value": "@contemel.ia", "url": "https://instagram.com/contemel.ia"},
+        {"label": "ig", "value": "@miscomplete.archive", "url": "https://instagram.com/miscomplete.archive"},
+        {"label": "twitch", "value": "retsuseihyoujin", "url": "https://twitch.tv/retsuseihyoujin"},
+        {"label": "reddit", "value": "u/Contemelia", "url": "https://reddit.com/user/Contemelia"}
+    ]
+}
