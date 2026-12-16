@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://contemelia.github.io/"><img src="./assets/links/site-contemelia-github-io.svg" alt="site contemelia.github.io" height="32" /></a>&nbsp;<a href="https://instagram.com/contemel.ia"><img src="./assets/links/ig-contemel-ia.svg" alt="ig @contemel.ia" height="32" /></a>&nbsp;<a href="https://instagram.com/miscomplete.archive"><img src="./assets/links/ig-miscomplete-archive.svg" alt="ig @miscomplete.archive" height="32" /></a>&nbsp;<a href="https://twitch.tv/retsuseihyoujin"><img src="./assets/links/twitch-retsuseihyoujin.svg" alt="twitch retsuseihyoujin" height="32" /></a>&nbsp;<a href="https://reddit.com/user/Contemelia"><img src="./assets/links/reddit-u-contemelia.svg" alt="reddit u/Contemelia" height="32" /></a>
+  <a href="https://contemelia.github.io/"><img src="./assets/links/site-contemelia-github-io.svg" alt="site contemelia.github.io" height="32" /></a>&nbsp;<a href="https://instagram.com/contemel.ia"><img src="./assets/links/ig-contemel-ia.svg" alt="ig @contemel.ia" height="32" /></a>&nbsp;<a href="https://instagram.com/miscomplete.archive"><img src="./assets/links/ig-miscomplete-archive.svg" alt="ig @miscomplete.archive" height="32" /></a>&nbsp;<a href="https://twitch.tv/contemelia"><img src="./assets/links/twitch-contemelia.svg" alt="twitch contemelia" height="32" /></a>&nbsp;<a href="https://reddit.com/user/Contemelia"><img src="./assets/links/reddit-u-contemelia.svg" alt="reddit u/Contemelia" height="32" /></a>
 </p>
 
 <p align="center">
