@@ -22,37 +22,25 @@
   <a href="https://github.com/Contemelia/NORVA"><img src="./assets/projects/norva.svg" alt="NORVA: encrypt, fragment and key-exchange your way out of cloud data breaches." width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/Envyte"><img src="./assets/projects/envyte.svg" alt="Envyte: tiny .env loader and runner. pip install envyte." width="49%" /></a>
 </p>
 
-<!-- LIVE:ACTIVITY:START -->
-- `12 Dec 2026` made public [Contemelia/OTH-ECHO](https://github.com/Contemelia/OTH-ECHO)
-<!-- LIVE:ACTIVITY:END -->
+<p align="center">
+  <img src="./assets/currently.svg" alt="what I'm working on right now" width="100%" />
+</p>
 
 <p align="center">
   <img src="./assets/stack.svg" alt="languages, tools and certs I work with" width="100%" />
 </p>
 
-<!-- LIVE:REPOSITORIES:START -->
-| repo | what it is | last push |
-|---|---|---|
-| [MATTE](https://github.com/Contemelia/MATTE) | no description yet, it's on the list | 16 Dec 2026 |
-| [OTH-ECHO](https://github.com/Contemelia/OTH-ECHO) | no description yet, it's on the list | 12 Dec 2026 |
-| [BMW-Innovation-Challenge-2026-AI-Meal-Planner](https://github.com/Contemelia/BMW-Innovation-Challenge-2026-AI-Meal-Planner) | no description yet, it's on the list | 10 Oct 2026 |
-| [Quantum-Circuit-Retriever](https://github.com/Contemelia/Quantum-Circuit-Retriever) | Extract quantum circuit diagrams from arXiv papers and build a dataset for downstream NLP work. | 12 Apr 2026 |
-| [Envyte](https://github.com/Contemelia/Envyte) | Tiny helper to auto-load environment variables from .env files and run your commands or Python scripts with those variables available. It also exposes a small Python API for reading env values safely. | 18 Aug 2025 |
-<!-- LIVE:REPOSITORIES:END -->
+<p align="center">
+  <img src="./assets/live/activity.svg" alt="recent public activity, refreshed automatically" width="100%" />
+</p>
 
 <p align="center">
   <img src="./assets/live/repositories.svg" alt="most recently pushed repositories, refreshed automatically" width="100%" />
 </p>
 
-<!-- LIVE:LANGUAGES:START -->
-```text
-HTML              ███████████░░░░░░░░░░░░░   46.4 %
-Python            ██████░░░░░░░░░░░░░░░░░░   25.9 %
-Jupyter Notebook  ████░░░░░░░░░░░░░░░░░░░░   15.1 %
-JavaScript        ███░░░░░░░░░░░░░░░░░░░░░   10.8 %
-CSS               ░░░░░░░░░░░░░░░░░░░░░░░░    1.9 %
-```
-<!-- LIVE:LANGUAGES:END -->
+<p align="center">
+  <img src="./assets/live/languages.svg" alt="language share across my public repositories, refreshed automatically" width="100%" />
+</p>
 
 <p align="center">
   <picture>
@@ -63,7 +51,5 @@ CSS               ░░░░░░░░░░░░░░░░░░░░�
 </p>
 
 <p align="center">
-<!-- LIVE:UPDATED:START -->
-<sub>last refreshed 16 Dec 2026, 01:30 (Berlin) by a bot, not by me</sub>
-<!-- LIVE:UPDATED:END -->
+  <img src="./assets/live/status.svg" alt="time of the last automatic refresh" width="100%" />
 </p>
