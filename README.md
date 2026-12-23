@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Contemelia/8192"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/8192.svg" alt="8192" width="49%" /></a>&nbsp;<a href="https://github.com/Contemelia/PrePTEL"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/preptel.svg" alt="PrePTEL" width="49%" /></a>
+  <a href="https://github.com/Contemelia/PrePTEL"><img src="https://raw.githubusercontent.com/Contemelia/Contemelia/live-cards/projects/preptel.svg" alt="PrePTEL" width="49%" /></a>
 </p>
 
 <p align="center">
