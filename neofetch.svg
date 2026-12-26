@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="366" viewBox="0 0 860 366" font-family="'Space Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b388ff"/><stop offset="0.5" stop-color="#2ee6c9"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <style>
+      .line { opacity: 0; animation: appear 0.35s ease-out forwards; }
+      @keyframes appear { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+      .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.2s ease-out forwards; }
+      @keyframes grow { to { transform: scaleX(1); } }
+      .pulse { animation: pulse 1.6s ease-in-out infinite; }
+      @keyframes pulse { 50% { opacity: 0.25; } }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="857" height="363" rx="14" fill="#0d0b14" stroke="url(#edge)" stroke-width="3"/>
+  <circle cx="30" cy="24" r="6" fill="#ff5fa2"/><circle cx="50" cy="24" r="6" fill="#b388ff"/><circle cx="70" cy="24" r="6" fill="#2ee6c9"/>
+  <text x="430" y="29" text-anchor="middle" fill="#6b6385" font-size="13">~/neofetch</text>
+  <g xml:space="preserve">
+    <text class="line" style="animation-delay: 0.1s" x="28" y="76"><tspan fill="#2ee6c9">$ </tspan><tspan fill="#d8d2ea">neofetch</tspan></text>
+    <text class="line" style="animation-delay: 0.25s" x="28" y="100"><tspan fill="#ff5fa2" font-weight="700">    .----.       </tspan><tspan fill="#ff5fa2" font-weight="700">contemelia@github</tspan></text>
+    <text class="line" style="animation-delay: 0.37s" x="28" y="124"><tspan fill="#ff5fa2" font-weight="700">   / .--. \      </tspan><tspan fill="#6b6385">-----------------</tspan></text>
+    <text class="line" style="animation-delay: 0.49s" x="28" y="148"><tspan fill="#b388ff">  | |    '-'     </tspan><tspan fill="#2ee6c9">role:      </tspan><tspan fill="#d8d2ea">MSc AI @ OTH Amberg-Weiden</tspan></text>
+    <text class="line" style="animation-delay: 0.61s" x="28" y="172"><tspan fill="#b388ff">  | |            </tspan><tspan fill="#2ee6c9">uptime:    </tspan><tspan fill="#d8d2ea">4y 9m on github</tspan></text>
+    <text class="line" style="animation-delay: 0.73s" x="28" y="196"><tspan fill="#b388ff">  | |    .-.     </tspan><tspan fill="#2ee6c9">repos:     </tspan><tspan fill="#d8d2ea">10 public, 3 ★</tspan></text>
+    <text class="line" style="animation-delay: 0.85s" x="28" y="220"><tspan fill="#2ee6c9">   \ '--' /      </tspan><tspan fill="#2ee6c9">followers: </tspan><tspan fill="#d8d2ea">4</tspan></text>
+    <text class="line" style="animation-delay: 0.97s" x="28" y="244"><tspan fill="#2ee6c9">    '----'       </tspan><tspan fill="#2ee6c9">top langs: </tspan><tspan fill="#d8d2ea">html, python, jupyter notebook</tspan></text>
+    <text class="line" style="animation-delay: 1.09s" x="28" y="268"><tspan fill="#6b6385">                 </tspan><tspan fill="#2ee6c9">certs:     </tspan><tspan fill="#d8d2ea">CEHv12</tspan></text>
+    <text class="line" style="animation-delay: 1.21s" x="28" y="292"><tspan fill="#6b6385">                 </tspan><tspan fill="#2ee6c9">status:    </tspan><tspan fill="#d8d2ea">teaching python, breaking models</tspan></text>
+    <text class="line" style="animation-delay: 1.33s" x="28" y="316"><tspan fill="#6b6385">                 </tspan></text>
+    <text class="line" style="animation-delay: 1.45s" x="28" y="340"><tspan fill="#6b6385">                 </tspan><tspan fill="#ff5fa2" font-weight="700">███ </tspan><tspan fill="#b388ff">███ </tspan><tspan fill="#2ee6c9">███ </tspan><tspan fill="#d8d2ea">███ </tspan><tspan fill="#6b6385">███ </tspan></text>
+  </g>
+</svg>
